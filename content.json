@@ -1,0 +1,19 @@
+{
+  "name": "Franklin Specialist-Nissan",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Franklin Specialist-Nissan. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+13146457001",
+  "address": "6703 Arsenal Street, Saint Louis, MO, 63139",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63139",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#75e798",
+    "accent": "#51056d"
+  },
+  "recommended_domain": "franklinspecialistnissan.us",
+  "template": "classic"
+}
